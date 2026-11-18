@@ -16,7 +16,7 @@ const LINKS = [
   { href: "https://github.com/sivasathvik", id: "wd-github-link", label: "My GitHub", match: () => false },
   { href: "https://github.com/sivasathvik/kambaz-next-js", id: "wd-github", label: "Kambaz GitHub", match: () => false },
   { href: "https://github.com/sivasathvik/webdev-server", id: "wd-server-github-link", label: "Server GitHub", match: () => false },
-  { href: "https://webdev-server.onrender.com", id: "wd-render-link", label: "Render API", match: () => false },
+  { href: "https://webdev-server-0xbp.onrender.com", id: "wd-render-link", label: "Render API", match: () => false },
 ] as const;
 
 const baseClass = "inline-block rounded px-2 py-0.5 text-blue-600 hover:underline";
