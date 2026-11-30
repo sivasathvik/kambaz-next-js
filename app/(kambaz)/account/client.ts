@@ -29,6 +29,22 @@ export const profile = async () => {
   );
   return response.data;
 };
+export const findAllUsers = async () => {
+  const response = await axiosWithCredentials.get(USERS_API);
+  return response.data;
+};
+export const findUsersByRole = async (role: string) => {
+  const response = await axios.get(`${USERS_API}?role=${role}`);
+  return response.data;
+};
+export const findUsersByPartialName = async (name: string) => {
+  const response = await axios.get(`${USERS_API}?name=${name}`);
+  return response.data;
+};
+export const findUserById = async (id: string) => {
+  const response = await axios.get(`${USERS_API}/${id}`);
+  return response.data;
+};
 // ---- People table (5.4.9) ----
 const COURSES_API = `${HTTP_SERVER}/api/courses`;
 export const findUsersForCourse = async (courseId: string) => {
