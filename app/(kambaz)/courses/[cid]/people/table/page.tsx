@@ -3,7 +3,8 @@ import { useCallback, useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import axios from "axios";
 import PeopleTable from "../Table";
-import * as client from "../../../../account/client";
+import * as client from "../../../client";
+import * as accountClient from "../../../../account/client";
 import {
   emptyUser,
   useAccountContext,
@@ -33,7 +34,7 @@ export default function CoursePeople() {
     setError("");
     if (person.firstName.trim() === "" && person.lastName.trim() === "") return;
     try {
-      await client.createUserForCourse(courseId, person);
+      await accountClient.createUserForCourse(courseId, person);
       setPerson(emptyUser);
       await fetchUsers();
     } catch (e) {

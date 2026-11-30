@@ -49,12 +49,8 @@ export const findUserById = async (id: string) => {
   const response = await axios.get(`${USERS_API}/${id}`);
   return response.data;
 };
-// ---- People table (5.4.9) ----
+// ---- People "+ People" (5.4.9); the list itself is courses/client.ts ----
 const COURSES_API = `${HTTP_SERVER}/api/courses`;
-export const findUsersForCourse = async (courseId: string) => {
-  const response = await axiosWithCredentials.get(`${COURSES_API}/${courseId}/users`);
-  return response.data;
-};
 export const createUserForCourse = async (courseId: string, user: unknown) => {
   const response = await axiosWithCredentials.post(
     `${COURSES_API}/${courseId}/users`,
